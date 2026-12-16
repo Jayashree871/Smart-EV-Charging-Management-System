@@ -1,26 +1,52 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Register</title>
-<link rel="stylesheet" href="style.css">
+    <title>Register - KARA</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
- 
+
 <div class="container">
-<h2>User Registration</h2>
- 
-<input type="text" placeholder="Full Name">
-<input type="email" placeholder="Email">
-<input type="text" placeholder="Vehicle Number">
-<input type="password" placeholder="Password">
- 
-<button>Register</button>
- 
-<br><br>
- 
-<a href="login.html">Already have an account? Login</a>
- 
+    <h2>User Registration</h2>
+
+    <form id="registerForm">
+
+        <input type="text"
+               id="name"
+               placeholder="Full Name"
+               required>
+
+        <input type="email"
+               id="email"
+               placeholder="Email"
+               required>
+
+        <input type="text"
+               id="vehicle_number"
+               placeholder="Vehicle Number"
+               required>
+
+        <input type="password"
+               id="password"
+               placeholder="Password"
+               minlength="8"
+               required>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+    <p id="message" role="status"></p>
+
+    <br>
+
+    <a href="login.html">
+        Already have an account? Login
+    </a>
+
 </div>
- 
+
+<script src="register.js"></script>
+
 </body>
 </html>
