@@ -1,38 +1,126 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Book Slot</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Charging Slot | KARA</title>
+    <link rel="stylesheet" href="style.css?v=4">
 </head>
-<body>
 
-<div class="container">
+<body class="booking-page">
 
-<h2>Book Charging Slot</h2>
+<header class="navbar">
+    <a href="index.html" class="logo">
+        <span class="logo-icon">⚡</span> KARA
+    </a>
 
-<select>
-<option>Green Charge Hub</option>
-<option>Fast EV Station</option>
-<option>EV Power Grid</option>
-</select>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="stations.html">Stations</a>
+        <a href="booking.html" class="active">Book Slot</a>
+        <a href="history.html">My Bookings</a>
+    </nav>
+</header>
 
-<input type="date">
-<input type="time">
+<main class="booking-main">
 
-<button onclick="showMessage()">
-Confirm Booking
-</button>
+    <div class="booking-heading">
+        <span class="badge">SMART CHARGING RESERVATION</span>
 
-<p id="msg"></p>
+        <h1>Book Your <span>Charging Slot</span></h1>
+
+        <p>
+            Select your preferred charging station,
+            date, and time to plan your EV charging.
+        </p>
+    </div>
+
+    <section class="booking-card">
+
+        <div class="booking-card-header">
+            <div class="booking-icon">⚡</div>
+
+            <div>
+                <h2>Charging Reservation</h2>
+                <p>Complete the details below</p>
+            </div>
+        </div>
+
+        <form id="bookingForm">
+
+            <div class="booking-form-group">
+                <label for="station">Charging Station</label>
+
+                <select id="station" required>
+                    <option value="">Select Charging Station</option>
+                    <option value="Green Charge Hub">
+                        Green Charge Hub - Salem
+                    </option>
+                    <option value="Fast EV Station">
+                        Fast EV Station - Chennai
+                    </option>
+                    <option value="EV Power Grid">
+                        EV Power Grid - Coimbatore
+                    </option>
+                </select>
+            </div>
+
+            <div class="booking-form-row">
+
+                <div class="booking-form-group">
+                    <label for="bookingDate">Booking Date</label>
+                    <input
+                        type="date"
+                        id="bookingDate"
+                        required
+                    >
+                </div>
+
+                <div class="booking-form-group">
+                    <label for="bookingTime">Charging Time</label>
+                    <input
+                        type="time"
+                        id="bookingTime"
+                        required
+                    >
+                </div>
+
+            </div>
+
+            <div class="booking-info">
+                <span>⚡</span>
+                <p>
+                    Select your preferred slot.
+                    Actual availability will be verified
+                    when backend integration is enabled.
+                </p>
+            </div>
+
+            <button type="submit" class="booking-submit">
+                Confirm Booking →
+            </button>
+
+        </form>
+
+        <div id="msg" class="booking-message"
+             role="status" aria-live="polite"></div>
+
+    </section>
+
+    <div class="booking-bottom-link">
+        <p>
+            Want to view your previous reservations?
+            <a href="history.html">View Booking History →</a>
+        </p>
+    </div>
+
+</main>
 
 <script>
-function showMessage() {
-document.getElementById("msg").innerHTML =
-"✅ Slot Booked Successfully!";
-}
-</script>
+const bookingForm = document.getElementById("bookingForm");
+const bookingDate = document.getElementById("bookingDate");
 
-</div>
-
-</body>
-</html>
+const today = new Date();
+const localToday = new Date(
+    today.getTime() - today.getTimezoneOffset() * 60000
+)
