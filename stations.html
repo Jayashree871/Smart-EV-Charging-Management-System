@@ -1,49 +1,128 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Charging Stations</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charging Stations | KARA</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
 
-<div class="container">
+<body class="stations-page">
 
-<h2>Available EV Charging Stations</h2>
+<header class="navbar">
+    <a href="index.html" class="logo">
+        <span class="logo-icon">⚡</span> KARA
+    </a>
 
-<table border="1" width="100%">
-<tr>
-<th>Station</th>
-<th>Location</th>
-<th>Slots</th>
-</tr>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="stations.html" class="active">Stations</a>
+        <a href="booking.html">Book Slot</a>
+        <a href="history.html">My Bookings</a>
+    </nav>
+</header>
 
-<tr>
-<td>Green Charge Hub</td>
-<td>Salem</td>
-<td>5</td>
-</tr>
+<main class="stations-main">
 
-<tr>
-<td>Fast EV Station</td>
-<td>Chennai</td>
-<td>3</td>
-</tr>
+    <div class="stations-header">
+        <span class="badge">EXPLORE CHARGING NETWORK</span>
 
-<tr>
-<td>EV Power Grid</td>
-<td>Coimbatore</td>
-<td>6</td>
-</tr>
+        <h1>Find Your Perfect <span>Charging Station</span></h1>
 
-</table>
+        <p>
+            Explore EV charging stations and select
+            your preferred location to book a charging slot.
+        </p>
+    </div>
 
-<br>
+    <div class="stations-grid">
 
-<button onclick="window.location.href='booking.html';">
-Book Slot
-</button>
+        <article class="station-card">
+            <div class="station-icon">⚡</div>
 
-</div>
+            <div class="station-status">5 Slots Listed</div>
+
+            <h2>Green Charge Hub</h2>
+
+            <p class="station-location">📍 Salem, Tamil Nadu</p>
+
+            <div class="station-details">
+                <div>
+                    <span>Available Slots</span>
+                    <strong>05</strong>
+                </div>
+                <div>
+                    <span>Location</span>
+                    <strong>Salem</strong>
+                </div>
+            </div>
+
+            <a href="booking.html" class="station-button">
+                Book Charging Slot →
+            </a>
+        </article>
+
+        <article class="station-card">
+            <div class="station-icon">🔋</div>
+
+            <div class="station-status">3 Slots Listed</div>
+
+            <h2>Fast EV Station</h2>
+
+            <p class="station-location">📍 Chennai, Tamil Nadu</p>
+
+            <div class="station-details">
+                <div>
+                    <span>Available Slots</span>
+                    <strong>03</strong>
+                </div>
+                <div>
+                    <span>Location</span>
+                    <strong>Chennai</strong>
+                </div>
+            </div>
+
+            <a href="booking.html" class="station-button">
+                Book Charging Slot →
+            </a>
+        </article>
+
+        <article class="station-card">
+            <div class="station-icon">🔌</div>
+
+            <div class="station-status">6 Slots Listed</div>
+
+            <h2>EV Power Grid</h2>
+
+            <p class="station-location">📍 Coimbatore, Tamil Nadu</p>
+
+            <div class="station-details">
+                <div>
+                    <span>Available Slots</span>
+                    <strong>06</strong>
+                </div>
+                <div>
+                    <span>Location</span>
+                    <strong>Coimbatore</strong>
+                </div>
+            </div>
+
+            <a href="booking.html" class="station-button">
+                Book Charging Slot →
+            </a>
+        </article>
+
+    </div>
+
+    <div class="stations-note">
+        <span>⚡</span>
+        <p>
+            Plan your charging ahead of time with KARA.
+            Select a station and continue to slot booking.
+        </p>
+    </div>
+
+</main>
 
 </body>
 </html>
