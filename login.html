@@ -1,23 +1,84 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Login</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | KARA EV Charging</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
- 
-<div class="container">
- 
-<h2>User Login</h2>
- 
-<input type="email" placeholder="Email">
-<input type="password" placeholder="Password">
- 
-<button onclick="window.location.href='stations.html';">
-Login
-</button>
- 
-</div>
- 
+
+<body class="login-page">
+
+<header class="navbar">
+    <a href="index.html" class="logo">
+        <span class="logo-icon">⚡</span> KARA
+    </a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="stations.html">Stations</a>
+        <a href="register.html">Register</a>
+        <a href="login.html" class="active">Login</a>
+    </nav>
+</header>
+
+<main class="login-main">
+
+    <section class="login-card">
+
+        <div class="login-header">
+            <div class="login-icon">⚡</div>
+
+            <h1>Welcome Back!</h1>
+
+            <p>
+                Login to KARA and continue your
+                smart EV charging journey.
+            </p>
+        </div>
+
+        <form action="stations.html" method="get">
+
+            <div class="login-form-group">
+                <label for="login-email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="login-email"
+                    placeholder="Enter your email address"
+                    autocomplete="email"
+                    required
+                >
+            </div>
+
+            <div class="login-form-group">
+                <label for="login-password">Password</label>
+
+                <input
+                    type="password"
+                    id="login-password"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                >
+            </div>
+
+            <button type="submit" class="login-submit">
+                Login to KARA →
+            </button>
+
+        </form>
+
+        <div class="login-footer">
+            <p>
+                Don't have an account?
+                <a href="register.html">Create Account</a>
+            </p>
+        </div>
+
+    </section>
+
+</main>
+
 </body>
 </html>
