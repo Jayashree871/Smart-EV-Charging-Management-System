@@ -123,4 +123,38 @@ const bookingDate = document.getElementById("bookingDate");
 const today = new Date();
 const localToday = new Date(
     today.getTime() - today.getTimezoneOffset() * 60000
-)
+).toISOString().split("T")[0];
+
+bookingDate.min = localToday;
+
+bookingForm.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const station = document.getElementById("station").value;
+    const date = bookingDate.value;
+    const time = document.getElementById("bookingTime").value;
+
+    const message = document.getElementById("msg");
+
+    if (!station || !date || !time) {
+        message.textContent = "Please complete all booking details.";
+        return;
+    }
+
+    if (date < localToday) {
+        message.textContent = "Please select today or a future date.";
+        return;
+    }
+
+    message.textContent =
+        "Demo booking confirmed for " +
+        station + " on " + date +
+        " at " + time +
+        ". This reservation has not been saved.";
+
+    message.classList.add("success");
+});
+</script>
+
+</body>
+</html>
