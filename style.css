@@ -24,3 +24,211 @@
     position: relative;
     z-index: 2;
 }
+/* ================================
+   KARA PREMIUM REGISTRATION PAGE
+================================ */
+
+.register-page {
+    background:
+        radial-gradient(
+            circle at 20% 20%,
+            rgba(0, 230, 138, 0.10),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 85% 80%,
+            rgba(0, 230, 138, 0.07),
+            transparent 35%
+        ),
+        #070d19;
+
+    min-height: 100vh;
+}
+
+.register-main {
+    min-height: calc(100vh - 82px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+.register-card {
+    width: 100%;
+    max-width: 480px;
+    padding: 42px;
+    background: rgba(16, 27, 45, 0.95);
+    border: 1px solid rgba(0, 230, 138, 0.22);
+    border-radius: 22px;
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.45),
+        0 0 35px rgba(0, 230, 138, 0.06);
+}
+
+.register-header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.register-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(0, 230, 138, 0.10);
+    border: 1px solid rgba(0, 230, 138, 0.25);
+    border-radius: 18px;
+
+    color: #00e68a;
+    font-size: 30px;
+}
+
+.register-header h1 {
+    color: #ffffff;
+    font-size: 29px;
+    margin-bottom: 12px;
+}
+
+.register-header p {
+    color: #9baac0;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* FORM */
+
+.register-page .form-group {
+    margin-bottom: 22px;
+}
+
+.register-page .form-group label {
+    display: block;
+    margin-bottom: 9px;
+
+    color: #dce6f3;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.register-page .form-group input {
+    width: 100%;
+    padding: 14px 16px;
+
+    background: #0b1423;
+    border: 1px solid #29384e;
+    border-radius: 10px;
+
+    color: #ffffff;
+    font-size: 15px;
+
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.register-page .form-group input::placeholder {
+    color: #718198;
+}
+
+.register-page .form-group input:focus {
+    border-color: #00e68a;
+
+    box-shadow:
+        0 0 0 3px rgba(0, 230, 138, 0.12);
+}
+
+.register-page .form-group small {
+    display: block;
+    margin-top: 7px;
+
+    color: #91a1b7;
+    font-size: 12px;
+}
+
+/* SUBMIT BUTTON */
+
+.register-submit {
+    width: 100%;
+    padding: 15px;
+
+    margin-top: 8px;
+
+    background: #00e68a;
+    border: none;
+    border-radius: 10px;
+
+    color: #06120d;
+    font-size: 16px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    box-shadow:
+        0 0 25px rgba(0, 230, 138, 0.18);
+}
+
+.register-submit:hover {
+    background: #4cffb2;
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 0 35px rgba(0, 230, 138, 0.35);
+}
+
+.register-submit:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 3px;
+}
+
+/* STATUS MESSAGE */
+
+.register-page #message {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 14px;
+}
+
+/* LOGIN LINK */
+
+.register-footer {
+    margin-top: 25px;
+    padding-top: 22px;
+
+    border-top: 1px solid rgba(255,255,255,0.08);
+    text-align: center;
+}
+
+.register-footer p {
+    color: #9baac0;
+    font-size: 14px;
+}
+
+.register-footer a {
+    color: #00e68a;
+    font-weight: 700;
+}
+
+.register-footer a:hover {
+    text-decoration: underline;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    .register-main {
+        padding: 35px 15px;
+    }
+
+    .register-card {
+        padding: 28px 22px;
+    }
+
+    .register-header h1 {
+        font-size: 25px;
+    }
+}
