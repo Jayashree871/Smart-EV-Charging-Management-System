@@ -1,38 +1,102 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Booking History</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking History | KARA</title>
+    <link rel="stylesheet" href="style.css?v=4">
 </head>
-<body>
- 
-<div class="container">
- 
-<h2>Booking History</h2>
- 
-<table border="1" width="100%">
- 
-<tr>
-<th>ID</th>
-<th>Station</th>
-<th>Date</th>
-</tr>
- 
-<tr>
-<td>101</td>
-<td>Green Charge Hub</td>
-<td>15-Nov-2026</td>
-</tr>
- 
-<tr>
-<td>102</td>
-<td>Fast EV Station</td>
-<td>20-Nov-2026</td>
-</tr>
- 
-</table>
- 
-</div>
- 
+
+<body class="history-page">
+
+<header class="navbar">
+    <a href="index.html" class="logo">
+        <span class="logo-icon">⚡</span> KARA
+    </a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="stations.html">Stations</a>
+        <a href="booking.html">Book Slot</a>
+        <a href="history.html" class="active">My Bookings</a>
+    </nav>
+</header>
+
+<main class="history-main">
+
+    <div class="history-heading">
+        <span class="badge">CHARGING ACTIVITY</span>
+
+        <h1>Your <span>Booking History</span></h1>
+
+        <p>
+            Explore your previous charging reservations
+            and keep track of your charging activity.
+        </p>
+    </div>
+
+    <section class="history-card">
+
+        <div class="history-card-header">
+            <div>
+                <h2>Recent Reservations</h2>
+                <p>Sample booking records for UI demonstration</p>
+            </div>
+
+            <a href="booking.html" class="history-new-booking">
+                + New Booking
+            </a>
+        </div>
+
+        <div class="history-table-wrapper">
+
+            <table class="history-table">
+                <thead>
+                    <tr>
+                        <th>Booking ID</th>
+                        <th>Charging Station</th>
+                        <th>Booking Date</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td class="booking-id">#101</td>
+
+                        <td>
+                            <span class="history-station-icon">⚡</span>
+                            Green Charge Hub
+                        </td>
+
+                        <td>15 Nov 2026</td>
+                    </tr>
+
+                    <tr>
+                        <td class="booking-id">#102</td>
+
+                        <td>
+                            <span class="history-station-icon">🔋</span>
+                            Fast EV Station
+                        </td>
+
+                        <td>20 Nov 2026</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+    </section>
+
+    <div class="history-bottom">
+        <p>
+            ⚡ Plan your next charging session with KARA.
+        </p>
+
+        <a href="stations.html">Explore Charging Stations →</a>
+    </div>
+
+</main>
+
 </body>
 </html>
