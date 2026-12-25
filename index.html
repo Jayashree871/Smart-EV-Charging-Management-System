@@ -1,48 +1,147 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>KARA EV Charging Station Management System</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KARA | Smart EV Charging</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav>
-    <a href="index.html">Home</a>
-    <a href="register.html">Register</a>
-    <a href="login.html">Login</a>
-    <a href="stations.html">Stations</a>
-</nav>
 
-<div class="container">
+<header class="navbar">
+    <a href="index.html" class="logo">
+        <span class="logo-icon">⚡</span> KARA
+    </a>
 
-    <div class="hero">
-        <h1>⚡ KARA Smart EV Charging Station Management System</h1>
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="stations.html">Stations</a>
+        <a href="login.html">Login</a>
+        <a href="register.html" class="nav-btn">Get Started</a>
+    </nav>
+</header>
 
-        <p>
-            Book EV charging slots online, view charging station availability,
-            and manage charging schedules efficiently.
-        </p>
+<main>
 
-        <a href="register.html" class="btn">
-            Get Started
+    <section class="hero">
+        <div class="hero-content">
+            <div class="badge">⚡ THE FUTURE OF EV CHARGING</div>
+
+            <h1>
+                Power Your Journey.<br>
+                <span>Charge Smarter.</span>
+            </h1>
+
+            <p>
+                Discover EV charging stations, explore availability,
+                and reserve your charging slot effortlessly with KARA.
+                A smarter way to keep your journey moving.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="register.html" class="btn btn-primary">
+                    Get Started →
+                </a>
+
+                <a href="stations.html" class="btn btn-secondary">
+                    Explore Stations
+                </a>
+            </div>
+
+            <div class="hero-highlights">
+                <span>✓ Easy Booking</span>
+                <span>✓ Station Discovery</span>
+                <span>✓ Booking Management</span>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="visual-glow"></div>
+            <img
+                src="images/ev-charging.jpg"
+                alt="Electric vehicle at a charging station"
+                class="hero-image"
+            >
+            <div class="floating-card">
+                <span class="charging-icon">⚡</span>
+                <div>
+                    <strong>Smart Charging</strong>
+                    <small>Powered by KARA</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="section-heading">
+            <div class="badge">WHY CHOOSE KARA?</div>
+            <h2>Everything You Need to <span>Charge Smarter</span></h2>
+            <p>
+                A simple and intelligent platform to manage
+                your EV charging experience.
+            </p>
+        </div>
+
+        <div class="features-grid">
+
+            <a href="stations.html" class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Charging Stations</h3>
+                <p>
+                    Discover charging stations and explore
+                    available charging options.
+                </p>
+                <span class="feature-link">Explore Stations →</span>
+            </a>
+
+            <a href="booking.html" class="feature-card">
+                <div class="feature-icon">📅</div>
+                <h3>Smart Slot Booking</h3>
+                <p>
+                    Reserve your preferred charging slot
+                    and plan your journey efficiently.
+                </p>
+                <span class="feature-link">Book a Slot →</span>
+            </a>
+
+            <a href="history.html" class="feature-card">
+                <div class="feature-icon">📊</div>
+                <h3>Booking History</h3>
+                <p>
+                    View previous reservations and
+                    manage your charging activities.
+                </p>
+                <span class="feature-link">View History →</span>
+            </a>
+
+        </div>
+    </section>
+
+    <section class="cta">
+        <div>
+            <h2>Ready to Experience Smarter Charging?</h2>
+            <p>
+                Join KARA and simplify your EV charging journey.
+            </p>
+        </div>
+
+        <a href="register.html" class="btn btn-primary">
+            Start Your Journey →
         </a>
-    </div>
+    </section>
 
-    <div class="card">
-        <h2>🔋 Charging Stations</h2>
-        <p>View nearby EV charging stations and available slots.</p>
-    </div>
+</main>
 
-    <div class="card">
-        <h2>📅 Slot Booking</h2>
-        <p>Reserve charging slots in advance and avoid waiting.</p>
-    </div>
+<footer>
+    <div class="footer-content">
+        <div>
+            <h3>⚡ KARA</h3>
+            <p>Smart EV Charging Station Booking and Management System</p>
+        </div>
 
-    <div class="card">
-        <h2>📊 Booking History</h2>
-        <p>Track all previous bookings and charging sessions.</p>
+        <p>© 2026 KARA. All rights reserved.</p>
     </div>
-
-</div>
+</footer>
 
 </body>
 </html>
