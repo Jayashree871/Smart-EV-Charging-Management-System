@@ -415,23 +415,19 @@ footer p {
 }
 .hero {
     min-height: 650px;
-    display: flex;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
     align-items: center;
+    gap: 55px;
     padding: 90px 7%;
 
     background:
-        linear-gradient(
-            90deg,
-            rgba(7, 13, 25, 0.97) 0%,
-            rgba(7, 13, 25, 0.88) 35%,
-            rgba(7, 13, 25, 0.35) 70%,
-            rgba(7, 13, 25, 0.15) 100%
+        radial-gradient(
+            ellipse at 75% 40%,
+            rgba(0,230,138,0.09),
+            transparent 45%
         ),
-        url("images/ev-charging.png");
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+        #070d19;
 }
 
 .hero-content {
